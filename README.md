@@ -69,3 +69,14 @@
 2. Entpacke das ZIP-Archiv in einen beliebigen Ordner.
 3. Starte **`QuiqShot.exe`** per Doppelklick *(FFmpeg, Whisper & CUDA-Bibliotheken sind bereits enthalten)*.
 4. Der Browser öffnet sich automatisch unter `http://127.0.0.1:8765`.
+
+---
+
+## Mitwirkende, Ideen-Geber & Beta-Tester
+
+Ein großes Dankeschön an alle, die mit Ideen, Feedback und intensiven Tests geholfen haben, QuiqShot besser zu machen:
+
+| Unterstützer | Rolle | Kanal / Link |
+| :--- | :--- | :--- |
+| **🏆 Simon-Lee-DE** | **TOP-Unterstützer, Ideen-Geber & Beta-Tester** | [![Twitch](https://img.shields.io/badge/Twitch-simon__lee__de-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://www.twitch.tv/simon_lee_de) |
+
